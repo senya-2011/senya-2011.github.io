@@ -17,3 +17,7 @@ a{color:var(--leaf)}
 .button{display:inline-block;margin-top:14px;background:var(--warm);color:#23150a;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;overflow-wrap:anywhere}
 footer{margin-top:40px;font-size:15px;color:var(--mute)}
 @media(max-width:620px){.shots{grid-template-columns:repeat(2,1fr)}h1{font-size:25px}}
+.back{margin-bottom:20px}
+.app{display:flex;gap:18px;align-items:center;text-decoration:none;color:var(--ink)}
+.app img{width:88px;height:88px;border-radius:20px;flex:none}
+.app .go{color:var(--leaf)}
